@@ -19,9 +19,11 @@ To launch Provision Engine in the local environment, you need to create a shortc
 
 ![https://i.gyazo.com/b1e189ff74e6a6e738f8d7a6d2d2e6ab.png](https://i.gyazo.com/b1e189ff74e6a6e738f8d7a6d2d2e6ab.png)
 
-You then need to provide three arguments. The first argument is -provision; this tells the game that you intend to use Provision Engine and want to create a match from 2 JSON files.
+You then need to provide three arguments. The first argument is -provision; this tells the game that you intend to use Provision Engine and want to create a match from 2 JSON files, which define what teams will fight each other.
 
-These JSON files, need to be loaded into the game by using -jblue <filepath> and respectively, for red team -jred <filepath>.
+These JSON files need to be loaded into the game by using -jblue <filepath> and, respectively, for the red team -jred <filepath>.
+
+If you do everything correctly, the battle should start, and if you have AI running, some action should happen on screen. You need a valid API Key for the Battle Provision Engine to launch.
 
 
 
