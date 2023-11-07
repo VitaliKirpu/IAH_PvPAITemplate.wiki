@@ -13,7 +13,7 @@ PvP API works on the principle of Red Vs. Blue Round-Based Arena Matches, where 
 https://github.com/VitaliKirpu/IAH_PvPAITemplate/blob/master/jblue.json
 https://github.com/VitaliKirpu/IAH_PvPAITemplate/blob/master/jred.json
 
-These files are straightforward; they define teams, what bots teams have, and what equips alongside some dyes and decoratives they possess.
+These files are straightforward; they define teams, what bots teams have, and what equips alongside some dyes and decoratives they possess. You see a lot of numbers specified in the files; these are IDs, you can find all IDs in the official Game Wiki: [https://iamhacker.cc/wiki](https://iamhacker.cc/wiki)
 
 To launch Provision Engine in the local environment, you need to create a shortcut of IAH Executable.
 
