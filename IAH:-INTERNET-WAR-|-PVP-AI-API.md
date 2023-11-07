@@ -29,10 +29,14 @@ If you do everything correctly, the battle should start, and if you have AI runn
 
 **GET** Query match state. 
 
-Returns blueTeamLIFE int, 
+Returns
+
+blueTeamLIFE int, 
 redTeamLIFE, int, 
 redTeamName string,
 blueTeamName string,
-status string. (IN_PROGRESS,DRAW, RED_WON, BLUE_WON)
+
+status string.
+(IN_PROGRESS,DRAW, RED_WON, BLUE_WON)
 
 
