@@ -17,8 +17,9 @@ These files are straightforward; they define teams, what bots teams have, and wh
 
 A few Important considerations when dealing with composition JSON files: You always need to define at least one Remote User Bot (ID 30), and you need to define a hacker type, you can find hackerType's here: https://github.com/VitaliKirpu/IAH_SinglePlayerAITemplate/wiki/IAH:-INTERNET-WAR-%7C-SINGLEPLAYER-AI-API
 
-About Dyes: They are arrays because you can combine dyes together; if you combine Red and Blue dyes, you can create a yellow color.
-weaponMods: These are weapon mods, like clip mod, barrel mod, charm accessory and scope mod. Certain weapons have just one slot, but some weapons have many, do note, that weapon mods apply to custom weapons that you equip (equips array), not all bots can have equipable weapons, you need a WEAPON SWAP Tag for that.
+Dyes: They are arrays because you can combine dyes together; if you combine Red and Blue dyes, you can create a yellow color.
+
+WeaponMods: These are weapon mods, like clip mod, barrel mod, charm accessory and scope mod. Certain weapons have just one slot, but some weapons have many. Do note that weapon mods apply to custom weapons that you equip (equips array), not all bots can have equipable weapons, you need a WEAPON SWAP Tag for that.
 ***
 
 To launch Provision Engine in the local environment, you need to create a shortcut of IAH Executable.
