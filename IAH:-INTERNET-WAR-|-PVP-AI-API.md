@@ -30,7 +30,7 @@ You then need to provide three arguments. The first argument is -provision; this
 
 These JSON files need to be loaded into the game by using -jblue <filepath> and, respectively, for the red team -jred <filepath>.
 
-If you do everything correctly, the battle should start, and if you have AI running, some action should happen on screen. You need a valid API Key for the Battle Provision Engine to launch.
+If you do everything correctly, the battle should start, and if you have AI running, some action should happen on screen. You need a valid API Key for the Battle Provision Engine to launch. Only one provision JSON needs to have an API Key, and API Key will be used to Link your AI with that composition JSON during the match via /v1/apipassword endpoint.
 
 ### /v1/matchstate
 
