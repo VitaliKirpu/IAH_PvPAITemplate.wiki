@@ -4,9 +4,25 @@ You can read more about Singleplayer API here.
 
 https://github.com/VitaliKirpu/IAH_SinglePlayerAITemplate/wiki/IAH:-INTERNET-WAR-%7C-SINGLEPLAYER-AI-API
 
-It's advised to become familiar with single-player API and how basic single-player API works before you can use PvP API. In particular how endpoints /v1/botaction, /v1/apipassword and /v1/entities function.
+It's advised to be familiar with single-player API and how basic single-player API works before you can use PvP API. In particular, how endpoints /v1/botaction, /v1/apipassword and /v1/entities.
 
 ***
 
-PvP API works on a principle of 1VS1 Round-Based Arena Matches.
+PvP API works on the principle of Red Vs. Blue Round-Based Arena Matches, where composition files (JSON data) are fed into the battle provision engine, and then remote scripts control these transformed scripts. These remote scripts are the AI that you write.
+
+https://github.com/VitaliKirpu/IAH_PvPAITemplate/blob/master/jblue.json
+https://github.com/VitaliKirpu/IAH_PvPAITemplate/blob/master/jred.json
+
+These files are straightforward; they define teams, what bots teams have, and what equips alongside some dyes and decoratives they possess.
+
+To launch Provision Engine in the local environment, you need to create a shortcut of IAH Executable.
+
+![https://i.gyazo.com/b1e189ff74e6a6e738f8d7a6d2d2e6ab.png](https://i.gyazo.com/b1e189ff74e6a6e738f8d7a6d2d2e6ab.png)
+
+You then need to provide three arguments. The first argument is -provision; this tells the game that you intend to use Provision Engine and want to create a match from 2 JSON files.
+
+These JSON files, need to be loaded into the game by using -jblue <filepath> and respectively, for red team -jred <filepath>.
+
+
+
 
