@@ -17,6 +17,8 @@ These files are straightforward; they define teams, what bots teams have, and wh
 
 A few Important considerations when dealing with composition JSON files: You always need to define at least one Remote User Bot (ID 30), and you need to define a hacker type, you can find hackerType's here: https://github.com/VitaliKirpu/IAH_SinglePlayerAITemplate/wiki/IAH:-INTERNET-WAR-%7C-SINGLEPLAYER-AI-API
 
+***
+
 To launch Provision Engine in the local environment, you need to create a shortcut of IAH Executable.
 
 ![https://i.gyazo.com/b1e189ff74e6a6e738f8d7a6d2d2e6ab.png](https://i.gyazo.com/b1e189ff74e6a6e738f8d7a6d2d2e6ab.png)
