@@ -25,6 +25,14 @@ These JSON files need to be loaded into the game by using -jblue <filepath> and,
 
 If you do everything correctly, the battle should start, and if you have AI running, some action should happen on screen. You need a valid API Key for the Battle Provision Engine to launch.
 
+### /v1/matchstate
 
+**GET** Query match state. 
+
+Returns blueTeamLIFE int, 
+redTeamLIFE, int, 
+redTeamName string,
+blueTeamName string,
+status string. (IN_PROGRESS,DRAW, RED_WON, BLUE_WON)
 
 
