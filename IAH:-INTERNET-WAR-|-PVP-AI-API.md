@@ -43,4 +43,5 @@ blueTeamName string,
 status string.
 (IN_PROGRESS,DRAW, RED_WON, BLUE_WON)
 
-
+**Final Notes from Developer**
+_It's actually advised that you create software that can generate composition JSON files. You can, for example, extract data from the official Game Wiki page and then create a Windows Forms app or some other type of software that will allow you to create these files via GUI, but it's up to you, really._
